@@ -1,9 +1,8 @@
-**Domain Study **
-What is the Value Proposition of the Platform ?
+  What is the Value Proposition of the Platform ?
 
-List of Alternative Survey Platforms.
+  List of Alternative Survey Platforms.
 
-Psychology of surveyors,Respondents.
+  Psychology of surveyors,Respondents.
 
 Legal issues.
 
