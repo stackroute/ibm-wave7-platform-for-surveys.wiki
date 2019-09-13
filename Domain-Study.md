@@ -1,4 +1,4 @@
-  What is the Value Proposition of the Platform ?
+ >  What is the Value Proposition of the Platform ?
 
   List of Alternative Survey Platforms.
 
