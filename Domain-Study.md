@@ -28,7 +28,7 @@
 
  > When do People usually lie while taking surveys ?  (https://www.mtab.com/why-people-lie-on-customer-surveys-and-how-to-minimize-it/)
 
- > (People boast about their behavior)
+ (People boast about their behavior)
 (People become Defnsive)(Some may even be embarrassed by the question, finding it easier to lie than admit a truth they may find shameful.)(bad survey design)(People want to be socially accepted)(People are trying to be polite)(People don’t want to appear old-fashioned)(People can be hurried, annoyed or downright mischievous)
 
 > Survey Circles.
