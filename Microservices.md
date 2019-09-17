@@ -186,6 +186,8 @@ survey-service allows the user to create, update, delete surveys. It consumes th
 **mail-service:**
 mail-service allows the user to send mails to respondents. 
 
+**_API methods in mail-service :_**
+
 **mail.send**
 
  Endpoint : "send-mail"
@@ -198,6 +200,7 @@ mail-service allows the user to send mails to respondents.
 **user-response-service:**
 user-response-service allows the user to submit the responses. 
 
+**_API methods in user-response-service :_**
 
 **response.saveResponse**
 
