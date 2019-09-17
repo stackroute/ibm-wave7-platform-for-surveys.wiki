@@ -16,5 +16,8 @@ Avoiding cascading failures and synchronous calls - reactive designing for failu
 4. mail-service
 5. user-response-service
 
+**user-registration-service:**
+user-service performs the registration functionality. It gets the username, email, password and role of the user(Surveyer, Respondent). This data is published through kafka and uses mongodb to store the data. End point is "signup".
 
-user-registration-service:
+**login-service:**
+login-service allows only the authenticated users to login. It consumes the data from User-service through kafka and uses Mysql to store the data in database. It also publishes the data through kafka. End point is "login".
