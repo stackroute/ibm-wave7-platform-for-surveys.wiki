@@ -23,7 +23,58 @@ user-service performs the registration functionality. It gets the username, emai
 login-service allows only the authenticated users to login. It consumes the data from User-registration service through kafka and uses Mysql to store the data in database. It also publishes the data through kafka. End point is "login".
 
 **survey-service:**
-survey-service allows the user to create, update, delete surveys. It consumes the data from user-registraion-service through kafka when the user is registered. End points are "api/v1/survey" ,"api/v1/survey/{id}", "api/v1/publish","api/v1/recommendations/{id}", "api/v1/expiryCheck" ,"api/v1/relatedSurveys"  
+survey-service allows the user to create, update, delete surveys. It consumes the data from user-registraion-service through kafka when the user is registered. 
+
+_API METHODS IN THIS SERVICE :_
+
+ survey.saveSurvey 
+ Endpoint : "api/v1/survey",
+ Params : survey object, surveyorId
+ HttpMethod : Post
+
+ survey.saveSurvey 
+ Endpoint : "api/v1/survey",
+ Params : survey object, surveyorId
+ HttpMethod : Post
+
+ Survey.getAllSurveys 
+ Endpoint : "api/v1/survey",
+ HttpMethod : Get
+
+ survey.deleteSurvey 
+ Endpoint : "api/v1/survey/{id}",
+ Params : surveyId
+ HttpMethod : Delete
+
+ survey.updateSurvey 
+ Endpoint : "api/v1/survey",
+ Params : survey object
+ HttpMethod : Put
+
+ survey.getSurveyById 
+ Endpoint : "api/v1/survey/{id}",
+ Params : surveyId
+ HttpMethod : Put
+
+ survey.post 
+ Endpoint : "api/v1/publish",
+ HttpMethod : Post
+
+ survey.getRecomentadions 
+ Endpoint : "api/v1/recommendations/{id}",
+ Params : surveyId
+ HttpMethod : Get
+  
+ survey.surveyExpiryCheck 
+ Endpoint : "api/v1/expiryCheck",
+ Params : surveyId
+ HttpMethod : Get
+
+ survey.getRelatedSurveys 
+ Endpoint : "api/v1/relatedSurveys",
+ Params : surveyId
+ HttpMethod : Get
+
 
 **mail-service:**
 
