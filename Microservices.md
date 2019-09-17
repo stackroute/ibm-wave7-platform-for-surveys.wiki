@@ -19,8 +19,107 @@ Avoiding cascading failures and synchronous calls - reactive designing for failu
 **user-registration-service:**
 user-service performs the registration functionality. It gets the username, email, password and role of the user(Surveyer, Respondent). This data is published through kafka and uses mongodb to store the data. End point is "signup".
 
-**login-service:**
-login-service allows only the authenticated users to login. It consumes the data from User-registration service through kafka and uses Mysql to store the data in database. It also publishes the data through kafka. End point is "login".
+**_API methods in user-registreation-service :_**
+
+
+**userRegistration.saveUser**
+
+ Endpoint : "/user"
+
+ Params : user object 
+
+ HttpMethod : Post
+
+
+**userRegistration.getAllUsers**
+
+ Endpoint : "/user"
+
+ HttpMethod : Get
+
+
+**userRegistration.deleteUser**
+
+ Endpoint : "/user/{id}"
+
+ Params : userId  
+
+ HttpMethod : Delete
+
+
+**userRegistration.updateUser**
+
+ Endpoint : "/user/{id}"
+
+ Params : user object, userId  
+
+ HttpMethod : Put
+
+
+**userRegistration.getUserById**
+
+ Endpoint : "/user/{id}"
+
+ Params : userId  
+
+ HttpMethod : Get
+
+
+**userRegistration.getUserByEmail**
+
+ Endpoint : "/userByEmail/{email}"
+
+ Params : email  
+
+ HttpMethod : Get
+
+
+**userRegistration.saveUserEmail**
+
+ Endpoint : "/saveEmail"
+
+ Params : user object  
+
+ HttpMethod : Post 
+
+
+**userRegistration.getAllMails**
+
+ Endpoint : "/allMails"
+
+ HttpMethod : Get
+
+
+
+**login-authentication-service:**
+login-service allows only the authenticated users to login. It consumes the data from User-registration service through kafka and uses Mysql to store the data in database. It also publishes the data through kafka. 
+
+**_API methods in login-authentication-service :_**
+
+**login.createAuthenticationToken**
+
+ Endpoint : "/authenticate"
+
+ Params : JWTrequest 
+
+ HttpMethod : Post
+
+
+**login.saveUser**
+
+ Endpoint : "/register"
+
+ HttpMethod : Post
+
+
+**login.authenticate**
+
+ Endpoint : "/authenticate"
+
+ Params : username, password 
+
+ HttpMethod : Get
+
 
 **survey-service:**
 survey-service allows the user to create, update, delete surveys. It consumes the data from user-registraion-service through kafka when the user is registered. It also allows the user to save, update, delete the survey questions. 
