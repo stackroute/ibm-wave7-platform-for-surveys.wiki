@@ -15,3 +15,6 @@ Avoiding cascading failures and synchronous calls - reactive designing for failu
 3. survey-service
 4. mail-service
 5. user-response-service
+
+
+user-registration-service:
