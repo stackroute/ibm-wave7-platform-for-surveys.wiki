@@ -25,43 +25,43 @@ login-service allows only the authenticated users to login. It consumes the data
 **survey-service:**
 survey-service allows the user to create, update, delete surveys. It consumes the data from user-registraion-service through kafka when the user is registered. 
 
-_API METHODS IN THIS SERVICE :_
+**_API METHODS IN THIS SERVICE :_**
 
  survey.saveSurvey 
- Endpoint : "api/v1/survey",
+ Endpoint : "api/v1/survey"
  Params : survey object, surveyorId
  HttpMethod : Post
 
  survey.saveSurvey 
- Endpoint : "api/v1/survey",
+ Endpoint : "api/v1/survey"
  Params : survey object, surveyorId
  HttpMethod : Post
 
  Survey.getAllSurveys 
- Endpoint : "api/v1/survey",
+ Endpoint : "api/v1/survey"
  HttpMethod : Get
 
  survey.deleteSurvey 
- Endpoint : "api/v1/survey/{id}",
+ Endpoint : "api/v1/survey/{id}"
  Params : surveyId
  HttpMethod : Delete
 
  survey.updateSurvey 
- Endpoint : "api/v1/survey",
+ Endpoint : "api/v1/survey"
  Params : survey object
  HttpMethod : Put
 
  survey.getSurveyById 
- Endpoint : "api/v1/survey/{id}",
+ Endpoint : "api/v1/survey/{id}"
  Params : surveyId
  HttpMethod : Put
 
  survey.post 
- Endpoint : "api/v1/publish",
+ Endpoint : "api/v1/publish"
  HttpMethod : Post
 
  survey.getRecomentadions 
- Endpoint : "api/v1/recommendations/{id}",
+ Endpoint : "api/v1/recommendations/{id}"
  Params : surveyId
  HttpMethod : Get
   
