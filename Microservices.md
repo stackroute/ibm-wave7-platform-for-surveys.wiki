@@ -77,7 +77,7 @@ survey-service allows the user to create, update, delete surveys. It consumes th
  HttpMethod : Post
 
 
-** survey.getRecomentadions **
+**survey.getRecomentadions**
 
  Endpoint : "api/v1/recommendations/{id}"
 
