@@ -8,9 +8,8 @@ Kafka is a distributed streaming platform that is used publish and subscribe to 
 
 1. To download Apache Kafka in Ubuntu,
 
-[Download the latest stable version of Kafka from HTTP mirror ]
-
-(https://www.apache.org/dyn/closer.cgi?path=/kafka/2.3.0/kafka_2.12-2.3.0.tgz)
+   [Download the latest stable version of Kafka from HTTP mirror ]
+   (https://www.apache.org/dyn/closer.cgi?path=/kafka/2.3.0/kafka_2.12-2.3.0.tgz)
 
 1. Unzip this file. The Kafka instance (Broker) configurations are kept in the config directory.
 
