@@ -25,7 +25,7 @@ login-service allows only the authenticated users to login. It consumes the data
 **survey-service:**
 survey-service allows the user to create, update, delete surveys. It consumes the data from user-registraion-service through kafka when the user is registered. 
 
-**_API METHODS IN THIS SERVICE :_**
+**_API methods in survey-service :_**
 
 **survey.saveSurvey**
 
