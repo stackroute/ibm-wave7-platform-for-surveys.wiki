@@ -20,4 +20,12 @@ Avoiding cascading failures and synchronous calls - reactive designing for failu
 user-service performs the registration functionality. It gets the username, email, password and role of the user(Surveyer, Respondent). This data is published through kafka and uses mongodb to store the data. End point is "signup".
 
 **login-service:**
-login-service allows only the authenticated users to login. It consumes the data from User-service through kafka and uses Mysql to store the data in database. It also publishes the data through kafka. End point is "login".
+login-service allows only the authenticated users to login. It consumes the data from User-registration service through kafka and uses Mysql to store the data in database. It also publishes the data through kafka. End point is "login".
+
+**survey-service:**
+survey-service allows the user to create, update, delete surveys. It consumes the data from user-registraion-service through kafka when the user is registered. End points are "api/v1/survey" ,"api/v1/survey/{id}", "api/v1/publish","api/v1/recommendations/{id}", "api/v1/expiryCheck" ,"api/v1/relatedSurveys"  
+
+**mail-service:**
+
+**user-response-service:**
+user-response-service allows the user to submit the responses. 
