@@ -3,20 +3,20 @@ Microservice architecture is a method of developing software systems. Its focus 
 
 The closest to a standard definition of microservices is Microservices by James Lewis and Martin Fowler.
 
-**Key ingredients to microservices architecture are:**
+## **Key ingredients to microservices architecture are:**
 Independently deployable, small, domain-driven services
 communication through a well-defined wire protocol usually JSON over HTTP (curl-able interfaces)
 Well defined interfaces and minimal functionality
 Avoiding cascading failures and synchronous calls - reactive designing for failure
 
-**Microservices in Platform for Surveys:**
+## **Microservices in Platform for Surveys:**
 1. user-registration-service
 2. login-authentication-service
 3. survey-service
 4. mail-service
 5. user-response-service
 
-**user-registration-service:**
+### **user-registration-service:**
 user-service performs the registration functionality. It gets the username, email, password and role of the user(Surveyer, Respondent). This data is published through kafka and uses mongodb to store the data. End point is "signup".
 
 **_API methods in user-registreation-service :_**
@@ -91,7 +91,7 @@ user-service performs the registration functionality. It gets the username, emai
 
 
 
-**login-authentication-service:**
+### **login-authentication-service:**
 login-service allows only the authenticated users to login. It consumes the data from User-registration service through kafka and uses Mysql to store the data in database. It also publishes the data through kafka. 
 
 **_API methods in login-authentication-service :_**
@@ -282,7 +282,7 @@ survey-service allows the user to create, update, delete surveys. It consumes th
  HttpMethod : Get
 
 
-**mail-service:**
+### **mail-service:**
 mail-service allows the user to send mails to respondents. 
 
 **_API methods in mail-service :_**
@@ -296,7 +296,7 @@ mail-service allows the user to send mails to respondents.
  HttpMethod : Post
 
 
-**user-response-service:**
+### **user-response-service:**
 user-response-service allows the user to submit the responses. 
 
 **_API methods in user-response-service :_**
