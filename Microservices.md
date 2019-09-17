@@ -8,3 +8,10 @@ Independently deployable, small, domain-driven services
 communication through a well-defined wire protocol usually JSON over HTTP (curl-able interfaces)
 Well defined interfaces and minimal functionality
 Avoiding cascading failures and synchronous calls - reactive designing for failure
+
+**Microservices in Platform for Surveys: **
+1. user-registration-service
+2. login-authentication-service
+3. survey-service
+4. mail-service
+5. user-response-service
