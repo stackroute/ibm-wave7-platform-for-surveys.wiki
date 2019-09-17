@@ -1,3 +1,12 @@
+# NEO4J
+Neo4j is the world's most popular graph database management system (DBMS). It is also one of the most popular NoSQL database systems, as well as one of the more popular DBMSs of any category.
+### What does Neo4j Look Like?
+Neo4j stores and presents data in the form of a graph. Data is represented by nodes and relationships between those nodes.
+
+Neo4j databases (as with any graph database) are a lot different to relational databases such as MS Access, SQL Server, MySQL, etc. Relational databases use tables, rows, and columns to store data. They also present data in a tabular fashion.
+
+Neo4j doesn't use tables, rows, or columns to store or present data.
+
  # Download Neo4j
 First, download a copy of Neo4j from the Neo4j download page. 
 
