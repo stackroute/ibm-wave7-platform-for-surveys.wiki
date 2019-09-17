@@ -27,16 +27,7 @@ survey-service allows the user to create, update, delete surveys. It consumes th
 
 **_API METHODS IN THIS SERVICE :_**
 
- survey.saveSurvey
-
- Endpoint : "api/v1/survey"
-
- Params : survey object, surveyorId
-
- HttpMethod : Post
-
-
- survey.saveSurvey 
+###  survey.saveSurvey
 
  Endpoint : "api/v1/survey"
 
