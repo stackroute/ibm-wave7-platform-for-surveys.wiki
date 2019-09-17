@@ -27,7 +27,7 @@ survey-service allows the user to create, update, delete surveys. It consumes th
 
 **_API METHODS IN THIS SERVICE :_**
 
-###  survey.saveSurvey
+** survey.saveSurvey**
 
  Endpoint : "api/v1/survey"
 
@@ -36,14 +36,14 @@ survey-service allows the user to create, update, delete surveys. It consumes th
  HttpMethod : Post
 
 
- Survey.getAllSurveys 
+** Survey.getAllSurveys **
 
  Endpoint : "api/v1/survey"
 
  HttpMethod : Get
 
 
- survey.deleteSurvey 
+** survey.deleteSurvey **
 
  Endpoint : "api/v1/survey/{id}"
 
@@ -52,7 +52,7 @@ survey-service allows the user to create, update, delete surveys. It consumes th
  HttpMethod : Delete
 
 
- survey.updateSurvey 
+** survey.updateSurvey **
 
  Endpoint : "api/v1/survey"
 
@@ -61,7 +61,7 @@ survey-service allows the user to create, update, delete surveys. It consumes th
  HttpMethod : Put
 
 
- survey.getSurveyById 
+** survey.getSurveyById **
 
  Endpoint : "api/v1/survey/{id}"
 
@@ -70,14 +70,14 @@ survey-service allows the user to create, update, delete surveys. It consumes th
  HttpMethod : Put
 
 
- survey.post 
+** survey.post **
 
  Endpoint : "api/v1/publish"
 
  HttpMethod : Post
 
 
- survey.getRecomentadions 
+** survey.getRecomentadions **
 
  Endpoint : "api/v1/recommendations/{id}"
 
@@ -86,7 +86,7 @@ survey-service allows the user to create, update, delete surveys. It consumes th
  HttpMethod : Get
   
 
- survey.surveyExpiryCheck 
+** survey.surveyExpiryCheck **
 
  Endpoint : "api/v1/expiryCheck"
 
@@ -95,7 +95,7 @@ survey-service allows the user to create, update, delete surveys. It consumes th
  HttpMethod : Get
 
 
- survey.getRelatedSurveys 
+** survey.getRelatedSurveys **
 
  Endpoint : "api/v1/relatedSurveys"
 
