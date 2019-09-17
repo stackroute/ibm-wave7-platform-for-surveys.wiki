@@ -27,6 +27,24 @@ Kafka is a distributed streaming platform that is used publish and subscribe to 
 bin/zookeeper-server-stop.sh config/zookeeper.properties
 ./bin/kafka-server-stop.sh.
 
+# Commands
+
+### Send some messages :
+
+Kafka comes with a command line client that will take input from a file or from standard input and send it out as messages to the Kafka cluster. By default, each line will be sent as a separate message.
+
+Run the producer and then type a few messages into the console to send to the server.
+1. > bin/kafka-console-producer.sh --broker-list localhost:9092 --topic test
+1. This is a message
+1. This is another message
+
+### Start a consumer :
+
+Kafka also has a command line consumer that will dump out messages to standard output.
+1. > bin/kafka-console-consumer.sh --bootstrap-server localhost:9092 --topic test --from-beginning
+1. This is a message
+1. This is another message
+
 # Kafka Use Cases
 
 Kafka is used for stream processing, website activity tracking, metrics collection and monitoring, log aggregation, real-time analytics, CEP, ingesting data into Spark, ingesting data into Hadoop, CQRS, replay messages, error recovery, and guaranteed distributed commit log for in-memory computing (microservices).
