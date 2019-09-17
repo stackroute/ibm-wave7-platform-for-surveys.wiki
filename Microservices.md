@@ -1,4 +1,4 @@
-**Introduction To Microservices**
+**Introduction To Microservices:**
 Microservice architecture is a method of developing software systems. Its focus is building small, reusable, scalable services. Applying Microservices becomes very important when you have to create services for polyglot devices: wearables, Internet of Things (IOT), mobile, desktop, and web. The trend towards providing services for rich, native mobile application and web applications started the trend towards Microservices adoption. This is one reason why microservices lean heavily on web technologies like HTTP/REST/WebSocket with JSON, Message Pack, and their ilk. The web technologies provide a low barrier to entry and least common denominator to communication.
 
 The closest to a standard definition of microservices is Microservices by James Lewis and Martin Fowler.
@@ -23,7 +23,7 @@ user-service performs the registration functionality. It gets the username, emai
 login-service allows only the authenticated users to login. It consumes the data from User-registration service through kafka and uses Mysql to store the data in database. It also publishes the data through kafka. End point is "login".
 
 **survey-service:**
-survey-service allows the user to create, update, delete surveys. It consumes the data from user-registraion-service through kafka when the user is registered. 
+survey-service allows the user to create, update, delete surveys. It consumes the data from user-registraion-service through kafka when the user is registered. It also allows the user to save, update, delete the survey questions. 
 
 **_API methods in survey-service :_**
 
@@ -184,6 +184,50 @@ survey-service allows the user to create, update, delete surveys. It consumes th
 
 
 **mail-service:**
+mail-service allows the user to send mails to respondents. 
+
+**mail.send**
+
+ Endpoint : "send-mail"
+
+ Params : mail object
+
+ HttpMethod : Post
+
 
 **user-response-service:**
 user-response-service allows the user to submit the responses. 
+
+
+**response.saveResponse**
+
+ Endpoint : "api/v1/response"
+
+ Params : response object
+
+ HttpMethod : Post
+
+
+**response.saveResponseList**
+
+ Endpoint : "api/v1/responseList"
+
+ Params : response list
+
+ HttpMethod : Post
+
+
+**response.getAllUsers**
+
+ Endpoint : "api/v1/response"
+
+ HttpMethod : Get
+
+
+**response.getResponse**
+
+ Endpoint : "api/v1/response/{id}"
+
+ Params : questionId
+
+ HttpMethod : Get
