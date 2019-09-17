@@ -165,14 +165,22 @@ survey-service allows the user to create, update, delete surveys. It consumes th
  HttpMethod : Delete
 
 
-**surveyor.deleteSurveyor**
+**surveyor.updateSurveyor**
+
+ Endpoint : "api/v1/surveyor"
+
+ Params : surveyor object
+
+ HttpMethod : Update
+
+
+**surveyor.getSurveyorById**
 
  Endpoint : "api/v1/surveyor/{id}"
 
  Params : surveyorId
 
- HttpMethod : Delete
-
+ HttpMethod : Get
 
 
 **mail-service:**
