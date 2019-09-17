@@ -10,7 +10,6 @@ Once the file has downloaded, you can install Neo4j.
 ### Linux/UNIX Install (tar)
 1. Open up your terminal/shell.
 1. Extract the contents of the archive, 
-   using:** tar -xf  <filecode>**. 
    For example,**tar -xf neo4j-enterprise-2.3.1-unix.tar.gz**  the top level directory is referred to as 
    NEO4J_HOME
 1. Run Neo4j using $NEO4J_HOME/bin/neo4j console. Instead of ‘neo4j console’, you can use neo4j start to start 
