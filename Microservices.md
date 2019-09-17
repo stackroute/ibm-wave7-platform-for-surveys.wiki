@@ -224,10 +224,3 @@ user-response-service allows the user to submit the responses.
  HttpMethod : Get
 
 
-**response.getResponse**
-
- Endpoint : "api/v1/response/{id}"
-
- Params : questionId
-
- HttpMethod : Get
