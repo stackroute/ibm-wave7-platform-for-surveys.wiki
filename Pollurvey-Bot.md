@@ -14,5 +14,5 @@ Dialogflow is a natural language processing (NLP) platform that can be used to b
 Pollurvey Bot uses DialogFlow to help Survey Designers create questions for their surveys with the help of text-to-text or voice-to-text.
 
 Reference Links:
-1)https://www.dialogflow.com/
-2)https://www.kommunicate.io/product/bots-and-automation
+1. https://www.dialogflow.com/
+2. https://www.kommunicate.io/product/bots-and-automation
