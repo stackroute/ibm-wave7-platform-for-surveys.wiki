@@ -54,4 +54,6 @@ Swagbucks,Prize Rebel,Vindale Research,Pinecone Research,Global Test Market,MySu
  Knowing the Trigger Questions(Questions that are most likely to prompt lying are those that involve the three Bs
  Behavior,Beliefs,Belonging)
 
+>Survey reliability vs survey validity
+
 
