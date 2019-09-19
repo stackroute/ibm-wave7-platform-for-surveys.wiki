@@ -317,7 +317,7 @@ user-response-service allows the user to submit the responses.
  Params : response list
 
  HttpMethod : Post
-
+  
 
 **response.getAllUsers**
 
